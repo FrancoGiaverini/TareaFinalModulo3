@@ -1,0 +1,41 @@
+@use "../abstracts/variables";
+
+.footer {
+  display: flex;
+  justify-content: center;
+  padding: 1rem;
+  border-top: 1px solid variables.$primary;
+  margin-top: 10rem;
+  background-color: variables.$secondary; // blanco
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1rem;
+    list-style: none;
+    font-size: 1rem;
+    text-decoration: none;
+    color: variables.$tertiary; // gris oscuro
+  }
+
+  &__social {
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+
+    & a {
+      font-size: 1.5rem;
+      text-decoration: none;
+      color: variables.$primary; // azul
+
+      &:hover {
+        color: variables.$tertiary; // gris oscuro
+      }
+    }
+  }
+}
+

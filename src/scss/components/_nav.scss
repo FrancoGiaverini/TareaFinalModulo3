@@ -1,0 +1,40 @@
+@use "../abstracts/variables";
+@use "../abstracts/mixins";
+@use "./button";
+
+.navbar {
+  background-color: variables.$secondary !important; // blanco
+  color: variables.$tertiary !important; // gris oscuro
+  border-bottom: 1px solid variables.$primary;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+
+  &-brand {
+    color: variables.$primary !important; // azul
+    font-weight: bold;
+  }
+
+  &-collapse {
+    color: variables.$tertiary !important;
+  }
+
+  &-nav {
+    color: variables.$tertiary !important;
+    font-weight: medium;
+  }
+}
+
+.nav-link {
+  color: variables.$tertiary !important;
+
+  &.active {
+    color: variables.$primary !important;
+  }
+
+  &:hover {
+    color: variables.$primary !important;
+    text-decoration: underline !important;
+    text-underline-offset: 4px !important;
+  }
+}

@@ -1,0 +1,25 @@
+.aboutUs {
+  min-height: 70vh;
+
+  &__text {
+    max-width: 600px;
+
+    p {
+      font-size: 1.1rem;
+
+      @media (max-width: 768px) {
+        font-size: 1rem;
+      }
+    }
+  }
+
+  &__img img {
+    max-height: 550px;
+    width: 100%;
+    object-fit: cover;
+
+    @media (max-width: 768px) {
+      max-height: 400px;
+    }
+  }
+}
